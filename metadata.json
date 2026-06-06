@@ -1,0 +1,6 @@
+{
+  "name": "Smook Burger",
+  "description": "Premium artisanal burger restaurant - order fresh burgers, track delivery, join the tribe, and explore our story.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
